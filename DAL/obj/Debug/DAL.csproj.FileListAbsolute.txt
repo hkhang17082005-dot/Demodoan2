@@ -1,0 +1,13 @@
+D:\DemoDoAn\DoAnDemo\DAL\bin\Debug\DAL.dll.config
+D:\DemoDoAn\DoAnDemo\DAL\bin\Debug\DAL.dll
+D:\DemoDoAn\DoAnDemo\DAL\bin\Debug\DAL.pdb
+D:\DemoDoAn\DoAnDemo\DAL\bin\Debug\EntityFramework.dll
+D:\DemoDoAn\DoAnDemo\DAL\bin\Debug\EntityFramework.SqlServer.dll
+D:\DemoDoAn\DoAnDemo\DAL\bin\Debug\Guna.UI2.dll
+D:\DemoDoAn\DoAnDemo\DAL\bin\Debug\EntityFramework.xml
+D:\DemoDoAn\DoAnDemo\DAL\bin\Debug\EntityFramework.SqlServer.xml
+D:\DemoDoAn\DoAnDemo\DAL\obj\Debug\DAL.csproj.AssemblyReference.cache
+D:\DemoDoAn\DoAnDemo\DAL\obj\Debug\DAL.csproj.CoreCompileInputs.cache
+D:\DemoDoAn\DoAnDemo\DAL\obj\Debug\DAL.csproj.Up2Date
+D:\DemoDoAn\DoAnDemo\DAL\obj\Debug\DAL.dll
+D:\DemoDoAn\DoAnDemo\DAL\obj\Debug\DAL.pdb
